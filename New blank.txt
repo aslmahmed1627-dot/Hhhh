@@ -1,0 +1,20 @@
+print("hello world")
+name = input("enter your name ")
+age = input("enter your age ")
+card = input("inter your card")
+type = input("enter your type")
+date =input ("enter... ")
+pass_1 = input("enter your password ")
+if name ==("ahmed"):
+    print("true!")
+if age ==("45")   :
+    print("true")
+if date == ("11/2026")   :
+     print("true")
+if pass_1 == ("426")   :
+     print("true")
+if card == ("4754868047588835"):
+    print("true")
+if type ==("Visa")  :
+    print("true")
+    
